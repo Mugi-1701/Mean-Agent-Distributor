@@ -1,4 +1,3 @@
-// Main server entry point
 require("dotenv").config();
 
 const express = require("express");
@@ -14,8 +13,18 @@ const seedAdmin = require("./seed");
 const app = express();
 
 // Middleware
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://mean-agent-distributor.vercel.app",
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    credentials: true,
+  })
+);
+
 app.use(express.json());
-app.use(cors());
 
 // Connect DB and seed admin user
 connectDB()
