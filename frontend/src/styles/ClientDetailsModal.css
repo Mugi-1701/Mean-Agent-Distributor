@@ -1,0 +1,101 @@
+.client-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 12, 24, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2100;
+  animation: clientModalFade 180ms ease-out;
+}
+
+.client-modal-card {
+  width: min(92vw, 460px);
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(20, 28, 48, 0.95), rgba(12, 18, 34, 0.95));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  color: var(--text);
+  animation: clientModalScale 200ms ease-out;
+}
+
+.client-modal-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.18);
+  color: #c7d2fe;
+  border: 1px solid rgba(99, 102, 241, 0.35);
+}
+
+.client-modal-title {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.client-modal-body {
+  display: grid;
+  gap: 12px;
+  text-align: left;
+}
+
+.client-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.client-label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.client-value {
+  color: var(--text);
+  font-weight: 600;
+  text-align: right;
+}
+
+.client-modal-actions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+}
+
+.client-modal-close {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  background: rgba(148, 163, 184, 0.2);
+  color: #e2e8f0;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.client-modal-close:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes clientModalFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes clientModalScale {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

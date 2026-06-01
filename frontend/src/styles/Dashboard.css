@@ -1,0 +1,6 @@
+/* Dashboard page styles */
+.dashboard-header { display:flex; align-items:center; justify-content:space-between; gap:12px }
+.dashboard-header h1 { margin:0 }
+.dashboard-header .btn { margin-left:8px }
+.cards { margin-top:18px }
+

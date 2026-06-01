@@ -1,0 +1,28 @@
+/* Upload page styles */
+.upload-form { display:flex; gap:8px; align-items:center }
+.upload-card{border-radius:16px}
+
+.distributions { margin-top:16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px }
+
+/* Agent card for distribution results */
+.agent-card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.08);box-shadow:var(--shadow);display:flex;flex-direction:column}
+.agent-card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.agent-name{font-weight:700;color:var(--text)}
+.task-count{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;color:var(--muted);font-weight:700}
+
+.task-list{display:flex;flex-direction:column;gap:10px}
+.task-item{padding:10px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02)}
+.task-item.clickable{cursor:pointer;transition:transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease}
+.task-item.clickable:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,0.25);border-color:rgba(99,102,241,0.35)}
+.task-item.clickable:active{transform:translateY(-1px)}
+.task-first{font-weight:700;color:var(--text);margin-bottom:6px}
+.task-meta{font-size:13px;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* Empty state */
+.distribution-results .empty{background:transparent;padding:12px;border-radius:10px}
+
+@media (max-width: 600px){
+	.distributions{grid-template-columns:1fr}
+}
+
