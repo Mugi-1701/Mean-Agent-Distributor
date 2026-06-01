@@ -15,6 +15,10 @@ const app = express();
 app.use(express.json()); // parse JSON bodies
 app.use(cors()); // enable CORS
 
+app.get("/", (req, res) => {
+  res.send("Backend Running");
+});
+
 // Connect to DB and seed admin user
 connectDB()
   .then(() => seedAdmin())
